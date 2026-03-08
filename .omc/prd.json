@@ -1,0 +1,63 @@
+{
+  "title": "Phase 0: 프로젝트 초기 세팅",
+  "stories": [
+    {
+      "id": "T-001",
+      "title": "dev 브랜치 생성",
+      "passes": true,
+      "criteria": [
+        "git branch 'dev' 존재 ✅"
+      ]
+    },
+    {
+      "id": "T-002",
+      "title": "pnpm 워크스페이스 루트 설정",
+      "passes": true,
+      "criteria": [
+        "루트 package.json에 workspaces 설정 존재 ✅",
+        ".npmrc 파일 존재 ✅",
+        "pnpm install 성공 ✅"
+      ]
+    },
+    {
+      "id": "T-003",
+      "title": "packages/core 패키지 초기화",
+      "passes": true,
+      "criteria": [
+        "packages/core/package.json 존재 (@numberhero/core) ✅",
+        "packages/core/tsconfig.json 존재 ✅",
+        "zustand, break_infinity.js, immer 의존성 정의됨 ✅"
+      ]
+    },
+    {
+      "id": "T-004",
+      "title": "packages/web Vite 초기화",
+      "passes": true,
+      "criteria": [
+        "packages/web/package.json 존재 ✅",
+        "packages/web/vite.config.ts 존재 ✅",
+        "packages/web/index.html 존재 ✅",
+        "packages/web/src/main.tsx 존재 ✅"
+      ]
+    },
+    {
+      "id": "T-005",
+      "title": "ESLint + Prettier 설정",
+      "passes": true,
+      "criteria": [
+        "루트 .eslintrc.json 존재 ✅",
+        "루트 .prettierrc 존재 ✅"
+      ]
+    },
+    {
+      "id": "T-006",
+      "title": "Vitest 설정 (core 패키지)",
+      "passes": true,
+      "criteria": [
+        "packages/core/vitest.config.ts 존재 ✅",
+        "더미 테스트 파일 존재 ✅",
+        "pnpm test 실행 성공 ✅"
+      ]
+    }
+  ]
+}
