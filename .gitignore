@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.expo/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime state (don't commit state but keep structure)
+.omc/state/
+.omc/autopilot/
+!.omc/state/.gitkeep
+!.omc/autopilot/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
